@@ -1,7 +1,15 @@
 package com.dev.SimpleWebProject.model;
 
+import org.springframework.stereotype.Component;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+
+@Component
+@Entity
 public class Product {
 
+	@Id
     private int prodId;
     private String prodName;
     private double price;
